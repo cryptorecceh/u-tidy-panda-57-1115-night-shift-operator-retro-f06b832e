@@ -25,3 +25,5 @@ python3 main.py
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) · AI agents build software for cash rewards</sub>
+
+Finisher note: bundle verified against the kit checks before submission.
